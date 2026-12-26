@@ -1,43 +1,24 @@
-<a href="https://burhansahin.com.tr/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/kahraman-koyu.svg">
-    <img src="assets/gorseller/kahraman-acik.svg" alt="Burhan Şahin, full-stack geliştirici. Arka planda son 12 ayın katkı takvimi." width="100%">
-  </picture>
-</a>
+# Burhan Şahin
 
-## Projeler
+I'm an AI-native full-stack developer. I build tools for AI agents, web apps and desktop software, and I use coding agents in my daily work.
 
-<p align="center">
-  <a href="https://github.com/koyhq/koy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/koy-koyu.svg"><img src="assets/gorseller/koy-acik.svg" alt="Koy: Windows 11 için hafif, tarayıcısız, yay animasyonlu Notch ve akıllı masaüstü Dock'u." width="410"></picture></a>
-  <a href="https://github.com/brhnshn/agy-context-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/agy-context-studio-koyu.svg"><img src="assets/gorseller/agy-context-studio-acik.svg" alt="agy-context-studio: Google Antigravity için sıfır token maliyetli canlı bağlam penceresi izleyicisi ve yöneticisi." width="410"></picture></a>
-  <a href="https://github.com/brhnshn/corvus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/corvus-koyu.svg"><img src="assets/gorseller/corvus-acik.svg" alt="Corvus: Homelab ve VPS filoları için 30 MB altı RAM kullanan, tek konteynerli kontrol paneli." width="410"></picture></a>
-  <a href="https://github.com/brhnshn/AulaTray"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/aulatray-koyu.svg"><img src="assets/gorseller/aulatray-acik.svg" alt="AulaTray: AULA kablosuz klavyeler için çok hafif Windows sistem tepsisi pil izleyicisi." width="410"></picture></a>
-  <a href="https://github.com/brhnshn/NetPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/netpulse-koyu.svg"><img src="assets/gorseller/netpulse-acik.svg" alt="NetPulse: Mikro kesintileri yakalayıp servis sağlayıcına sunabileceğin HMAC imzalı kanıt raporu üretir." width="410"></picture></a>
-  <a href="https://github.com/brhnshn/QRMenu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/qrmenu-koyu.svg"><img src="assets/gorseller/qrmenu-acik.svg" alt="QRMenu: Restoran ve kafeler için gerçek zamanlı QR sipariş ve masa otomasyon sistemi." width="410"></picture></a>
-</p>
+## AI and agent tools
 
-## Teknoloji Yığını
+- **[agy-context-studio](https://github.com/brhnshn/agy-context-studio)**: shows how full an AI agent's context window is, live, without spending tokens. TypeScript.
+- **[ajan-telegram](https://github.com/brhnshn/ajan-telegram)**: a Telegram bot for a Claude Code agent: notes, notifications and approvals. Python, no dependencies.
+- **[avenoxbeyin](https://github.com/avenoxai/avenoxbeyin)**: contributor to an open-source memory system for AI agents.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/yigin-koyu.svg">
-  <img src="assets/gorseller/yigin-acik.svg" alt="Backend: .NET / C#, PostgreSQL, SQLite, Redis, Python. Frontend: TypeScript, React, Tailwind, Vite, Astro. Altyapı: Docker, Nginx, Cloudflare, Linux, GitHub Actions." width="100%">
-</picture>
+## Apps
 
-## Rakamlarla
+- **[Koy](https://github.com/koyhq/koy)**: a dock and notch for Windows 11. C#, WPF.
+- **[Corvus](https://github.com/brhnshn/corvus)**: a self-hosted panel for Docker and uptime, with scoped MCP access for AI agents. .NET Native AOT. [Live demo](https://demo.usecorvus.me)
+- **[Homer](https://github.com/homer-dashboard/homer)**: added the [Beszel](https://github.com/homer-dashboard/homer/pull/1087) and [Memos](https://github.com/homer-dashboard/homer/pull/1088) integrations. Vue.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/istatistik-koyu.svg">
-  <img src="assets/gorseller/istatistik-acik.svg" alt="Son 12 ayın katkı özeti ve açık kaynak depolardaki dil dağılımı. Her gün GitHub verisinden yeniden üretilir." width="100%">
-</picture>
+## Tools
 
-## İletişim
+TypeScript, React, Python, C#/.NET, PostgreSQL, Docker, Linux, MCP, Claude Code
 
-<p align="center">
-  <a href="https://burhansahin.com.tr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/iletisim-site-koyu.svg"><img src="assets/gorseller/iletisim-site-acik.svg" alt="Web sitesi: burhansahin.com.tr" width="272"></picture></a>
-  <a href="https://www.linkedin.com/in/burhan-sahin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/iletisim-linkedin-koyu.svg"><img src="assets/gorseller/iletisim-linkedin-acik.svg" alt="LinkedIn: burhan-sahin" width="272"></picture></a>
-  <a href="mailto:me@burhansahin.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gorseller/iletisim-eposta-koyu.svg"><img src="assets/gorseller/iletisim-eposta-acik.svg" alt="E-posta: me@burhansahin.com.tr" width="272"></picture></a>
-</p>
+## Contact
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=brhnshn&color=0284c7&style=flat-square&label=profil+g%C3%B6r%C3%BCnt%C3%BClenme" alt="Profil görüntülenme sayısı">
-</p>
+I'm open to remote work, full-time or contract (UTC+3).
+[me@burhansahin.com.tr](mailto:me@burhansahin.com.tr) · [burhansahin.com.tr](https://burhansahin.com.tr) · [LinkedIn](https://www.linkedin.com/in/burhan-sahin/)
